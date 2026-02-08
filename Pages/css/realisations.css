@@ -1,3 +1,9 @@
+body {
+    padding-top: 56px;
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    min-height: 100vh;
+}
+
 .bd-placeholder-img {
     font-size: 1.125rem;
     text-anchor: middle;
@@ -6,11 +12,110 @@
     -ms-user-select: none;
     user-select: none;
 }
+
 @media (min-width: 768px) {
     .bd-placeholder-img-lg {
         font-size: 3.5rem;
     }
 }
+
 .jumbotron {
     margin-bottom: 0px;
+    background: white;
+    border-radius: 0;
+    padding: 3rem 1rem;
+    margin-top: 0;
+}
+
+.jumbotron-heading {
+    color: #1976d2;
+    font-weight: 600;
+    font-size: 2.5rem;
+}
+
+.jumbotron .lead {
+    color: #546e7a;
+    font-size: 1.15rem;
+}
+
+.album {
+    background: transparent !important;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(100, 181, 246, 0.2);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(100, 181, 246, 0.3);
+}
+
+.card-img-top {
+    border-radius: 15px 15px 0 0;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-text {
+    color: #1976d2;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+.content-section {
+    background-color: #fff;
+    padding: 3rem 0;
+    margin-top: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(100, 181, 246, 0.2);
+}
+
+.content-section h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    color: #1976d2;
+    font-weight: 600;
+}
+
+.content-section p {
+    color: #546e7a;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #42a5f5, #64b5f6);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(66, 165, 245, 0.2);
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(135deg, #1e88e5, #42a5f5);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(66, 165, 245, 0.4);
+}
+
+footer {
+    background-color: white;
+    padding: 1rem 0;
+    margin-top: 3rem;
+    border-radius: 15px 15px 0 0;
+    box-shadow: 0 -5px 20px rgba(100, 181, 246, 0.1);
+}
+
+footer #copyright {
+    margin: 0;
+    padding: 1rem 0;
+    color: #1976d2;
+    font-weight: 500;
 }
