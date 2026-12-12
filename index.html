@@ -1,109 +1,126 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
-    <head>
-        <!-- Required meta tags -->
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Portfolio de Nicolas LE HUU NHO - BTS SIO SLAM">
-        <meta name="author" content="Nicolas LE HUU NHO">
-        <!-- Bootstrap CSS -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
-        <link rel="icon" href="favicon.ico">
-        <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
-        <link rel="stylesheet" href="./Pages/css/index.css">
-        <title>Portfolio de Nicolas LE HUU NHO</title>
-    </head>
-    <body>
-        <nav class="navbar navbar-dark bg-dark fixed-top navbar-expand-md">
-            <div class="container">
-                <button type="button" class="navbar-toggler" data-toggle="collapse"
-                        data-target="#navbar" aria-controls="navbar">
-                    <span class="sr-only">Navigation raccourcie</span>☰
-                </button>
-                <a class="navbar-brand" href=".\index.html">Mon portfolio</a>
-                <div id="navbar" class="navbar-collapse collapse">
-                    <ul class="nav navbar-nav">
-                        <li class="active nav-item">
-                            <a href=".\index.html" class="nav-link">
-                                <span class="fa fa-home"></span> Accueil
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a href=".\Pages\cv.html" class="nav-link">
-                                <span class="fa fa-id-badge"></span> CV
-                            </a>
-                        </li>
-                        <li class="dropdown nav-item">
-                            <a href="#" class="dropdown-toggle nav-link"
-                               data-toggle="dropdown" role="button">
-                                <span class="fa fa-list-alt"></span> Réalisations <span class="caret"></span>
-                            </a>
-                            <ul class="dropdown-menu" role="menu">
-                                <li role="presentation" class="dropdown-header dropdown-item">
-                                    En autonomie</li>
-                                <li role="presentation" class="dropdown-item">
-                                    <a role="menuitem" href=".\Pages\appliandroid.html">Nolark</a>
-                                </li>
-                                <li role="presentation" class="dropdown-item">
-                                    <a role="menuitem" href="https://nicolaslhn.github.io">Portfolio</a>
-                                </li>          
-                            </ul>
-                        </li>
-                        <li class="nav-item">
-                            <a href=".\Pages\mecontacter.html" class="nav-link"><span class="fa fa-envelope"></span>
-                                Me contacter
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-
-        <div class="main-header">
-            <div class="container">
-                <h1>Nicolas LE HUU NHO</h1>
-                <div class="row">
-                    <div class="col-md-2">
-                        <img src="Pages/images/nicolas.png" alt="Amélia Pilou" class="img-fluid">
-                    </div>
-                    <div class="col-md-10">
-                        <p>Je m'appelle Nicolas LE HUU NHO, j'ai 19 ans et ce site a pour vocation de me présenter en tant que personne, en tant qu'étudiante et candidate à l'obtention du BTS SIO (Services Informatiques aux Organisations) et en tant que future professionnelle de l'informatique.</p>
-                    </div>
-                </div>
-            </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nicolas Le Huu Nho | Portfolio</title>
+  <link rel="stylesheet" href="bootstrap.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#accueil">Nicolas Le Huu Nho</a>
+      <button class="navbar-toggler" type="button" id="bouton-menu" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#parcours">Formation et parcours</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section id="accueil" class="fond-gris">
+    <div class="container">
+      <h1 class="nom">Nicolas Le Huu Nho</h1>
+      <div class="trait"></div>
+      <div class="intro">
+        <p class="titre">Étudiant en développement d'applications</p>
+        <p class="sous-titre">BTS SIO SLAM</p>
+        <p>J'ai 20 ans, je suis passionné d'informatique et de nouvelles technologies depuis mon plus jeune âge. Je suis actuellement un BTS Services Informatiques aux Organisations, ce qui m'a décidé à aller au delà de la passion, afin de faire de l'informatique et plus particulièrement du développement d'applications, mon métier !</p>
+        <div class="liens-intro">
+          <a class="link-dark fw-bold" href="#">CV</a>
         </div>
-
-        <div class="content-section">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-4">
-                        <h2>Étudiant en BTS SIO</h2>
-                        <p>J’ai choisi cette formation car elle me permet de développer des compétences solides en informatique tout en apprenant à être autonome et responsable. Elle m’aide à mieux m’organiser, à me fixer des objectifs clairs et à gérer mon travail de manière efficace, tout en utilisant des outils numériques et collaboratifs essentiels dans le domaine de l’informatique.</p>
-                        <p><a class="btn btn-secondary" href="https://bts-sio.lyc-bonaparte.fr/" target="_blank" role="button">En savoir plus »</a></p>
-                    </div>
-                    <div class="col-lg-4">
-                        <h2>Le BTS SIO</h2>
-                        <p>Passionné d'informatique depuis mon plus jeune âge, j'aime apprendre à faire de nouvelles choses avec mon ordinateur, mon smartphone ou ma tablette. Mais j'aimerais maintenant passer au niveau au-dessus et devenir une vraie Nerd, dans le bon sens du terme ! Après mon bac, le BTS SIO s'est présenté comme une évidence. Avec 60% d'Informatique "pure", 13% d'Économie, management et droit de l'informatique, 9% d'Anglais, 9% de culture générale et 9% de Maths, je savais que cette formation allait me mettre le pied à l'étrier pour poursuivre ensuite dans cette voie et devenir informaticien !</p>
-                        <p><a class="btn btn-secondary" href="https://fr.wikipedia.org/wiki/Brevet_de_technicien_supérieur_-_Services_informatiques_aux_organisations" target="_blank" role="button">En savoir plus »</a></p>
-                    </div>
-                    <div class="col-lg-4">
-                        <h2>Option B SLAM</h2>
-                        <p>En fin de premier semestre, on doit choisir notre option. "Solutions Logicielles et Applications Métiers" est l'option qui m'a séduit&nbsp;! Travailler en équipe à la satisfaction de besoins d'un client, définir des spécifications, faire des tests, corriger des bugs, faire de la maintenance, veiller à la sécurité des données à caractère personnel... tout en apprenant les bases du métier de développeuse : modélisation des données avec Merise et UML, programmation objet avec Java, C# et PHP, conception de bases de données sous PostgreSQL et MySQL, réalisation de composants logiciels avec Symfony, gestion de projet, méthodes agiles... J'étais sûre que ça serait fait pour moi !</p>
-                        <p><a class="btn btn-secondary" href="https://www.onisep.fr/Ressources/Univers-Formation/Formations/Post-bac/bts-services-informatiques-aux-organisations-option-b-solutions-logicielles-et-applications-metiers" target="_blank" role="button">En savoir plus »</a></p>
-                    </div>
-                </div>
-            </div>
+      </div>
+    </div>
+  </section>
+  <section id="projets">
+    <div class="container">
+      <h2>Projets</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <article class="card h-100"><div class="card-body">
+            <h3 class="card-title h5">Plages du Var</h3>
+            <p class="card-text">Application web pour les postes de secours : affluence, drapeaux et alertes météo.</p>
+            <p class="small text-muted">[Technologies utilisées]</p>
+            <a href="#" class="btn btn-sm btn-outline-dark">Voir le projet</a>
+          </div></article>
         </div>
+        <div class="col">
+          <article class="card h-100"><div class="card-body">
+            <h3 class="card-title h5">Chocolat’in</h3>
+            <p class="card-text">Site vitrine pour une chocolaterie.</p>
+            <p class="small text-muted">[Technologies utilisées]</p>
+            <a href="#" class="btn btn-sm btn-outline-dark">Voir le projet</a>
+          </div></article>
+        </div>
+        <div class="col">
+          <article class="card h-100"><div class="card-body">
+            <h3 class="card-title h5">Nolark</h3>
+            <p class="card-text">Site vitrine de casques pour moto et scooter.</p>
+            <p class="small text-muted">[Technologies utilisées]</p>
+            <a href="#" class="btn btn-sm btn-outline-dark">Voir le projet</a>
+          </div></article>
+        </div>
+      </div>
 
-        <footer>
-            <div class="container">
-                <p class="text-center" id="copyright">© Nicolas LE HUU NHO 2026</p>
-            </div>
-        </footer>
+      <h3 class="h6 text-muted mt-5 mb-3">Compétences</h3>
+      <div class="d-flex flex-wrap gap-2">
+        <span class="badge bg-white text-dark border">HTML / CSS</span>
+        <span class="badge bg-white text-dark border">JavaScript</span>
+        <span class="badge bg-white text-dark border">PHP</span>
+        <span class="badge bg-white text-dark border">MySQL</span>
+        <span class="badge bg-white text-dark border">Python</span>
+        <span class="badge bg-white text-dark border">Java</span>
+        <span class="badge bg-white text-dark border">Bash</span>
+        <span class="badge bg-white text-dark border">VBA</span>
+      </div>
+    </div>
+  </section>
+  <section id="parcours" class="fond-gris">
+    <div class="container">
+      <h2>Formation et parcours</h2>
+      <ul class="parcours col-lg-8">
+        <li>
+          <h3 class="h5 mb-1">BTS SIO, option SLAM</h3>
+          <p class="text-muted mb-0">Lycée Bonaparte, Toulon (2025 – 2027)</p>
+        </li>
+        <li>
+          <h3 class="h5 mb-1">Licence 1 Informatique</h3>
+          <p class="text-muted mb-0">Université de Toulon, La Garde (2024 – 2025)</p>
+        </li>
+        <li>
+          <h3 class="h5 mb-1">Baccalauréat : Math,NSI</h3>
+          <p class="text-muted mb-0">Lycée Beaussier (2024)</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <ul class="list-group col-lg-6">
+        <li class="list-group-item">E-mail : <a class="link-dark" href="mailto:votre.email@exemple.fr">nicolaslehuunho@gmail.com</a></li>
+        <li class="list-group-item">GitHub : <a class="link-dark" href="https://github.com/nicolaslhn">nicolaslhn</a></li>
+        <li class="list-group-item">LinkedIn : <a class="link-dark" href="https://www.linkedin.com/in/nicolas-le-huu-nho-421472363/">Nicolas LE HUU NHO</a></li>
+      </ul>
+    </div>
+  </section>
 
-        <!-- Optional JavaScript; choose one of the two! -->
-        <!-- Option 1: jQuery and Bootstrap Bundle (includes Popper) -->
-        <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
-    </body>
+  <footer class="border-top py-3 text-center text-muted small">Nicolas Le Huu Nho</footer>
+
+  <script>
+    const bouton = document.getElementById('bouton-menu');
+    const menu = document.getElementById('menu');
+    bouton.addEventListener('click', () => {
+      bouton.setAttribute('aria-expanded', menu.classList.toggle('show'));
+    });
+    menu.querySelectorAll('a').forEach(lien => lien.addEventListener('click', () => {
+      menu.classList.remove('show');
+      bouton.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
 </html>
